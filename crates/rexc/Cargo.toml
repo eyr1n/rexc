@@ -1,0 +1,21 @@
+[package]
+name = "rexc"
+description = "Ghostty-style GTK4 client for remote Rex terminal servers"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+adw = { version = "0.9.2", package = "libadwaita", features = ["v1_5"] }
+anyhow = "1.0.105"
+async-channel = "2.5.0"
+clap = { version = "4.6.10", features = ["derive"] }
+ghostty-vt = { version = "0.1.0", path = "../ghostty-vt" }
+gtk = { version = "0.11.5", package = "gtk4", features = ["v4_14"] }
+pangocairo = "0.22.9"
+rex-proto = { version = "0.1.0", path = "../rex-proto" }
+serde_json = "1.0.157"
+tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros", "signal", "sync"] }
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }

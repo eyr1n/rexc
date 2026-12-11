@@ -1,0 +1,5 @@
+/.tools/
+/target/
+/third_party/ghostty-vt-out/
+# Rex server docs copied from a live server (vendor content, kept local)
+/docs/protocol/

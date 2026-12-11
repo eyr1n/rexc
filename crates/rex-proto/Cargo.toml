@@ -1,0 +1,21 @@
+[package]
+name = "rex-proto"
+description = "The Rex terminal server protocol: SSH transport, control and data WebSockets"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+base64 = "0.23.1"
+futures-util = "0.3.34"
+percent-encoding = "2.3.2"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+thiserror = "2.0.21"
+tokio = { version = "1.54.1", features = ["net", "process", "rt", "sync", "time", "macros", "io-util", "fs"] }
+tokio-tungstenite = "0.30.0"
+tracing = "0.1.44"
+
+[dev-dependencies]
+tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros"] }

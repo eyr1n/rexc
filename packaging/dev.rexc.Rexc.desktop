@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Rexc
+Comment=Client for remote Rex terminal servers
+Exec=rexc
+Icon=dev.rexc.Rexc
+Terminal=false
+Categories=System;TerminalEmulator;
+StartupWMClass=dev.rexc.Rexc

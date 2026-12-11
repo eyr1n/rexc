@@ -1,0 +1,15 @@
+[package]
+name = "ghostty-vt"
+description = "Safe wrapper over libghostty-vt: terminal state from Rex snapshots and VT output"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+
+[build-dependencies]
+bindgen = "0.73.2"
+
+[lib]
+doctest = false

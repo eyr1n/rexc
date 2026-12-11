@@ -1,0 +1,4 @@
+# The image takes only the toolchain pin from the repository; the rest is
+# mounted at /work when a container runs.
+*
+!rust-toolchain.toml
