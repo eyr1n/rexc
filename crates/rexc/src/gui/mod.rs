@@ -614,11 +614,11 @@ fn build_window(app: &adw::Application, rt: &tokio::runtime::Handle, opts: Optio
     area.grab_focus();
 }
 
-/// Name the session and its shown tab in the header and the window title.
+/// Name the session in the header, and it and its shown tab in the window title.
 fn show_titles(st: &State, tabs: &tabs::Tabs, menu: &sessions::SessionMenu, window: &adw::ApplicationWindow) {
     let session = st.view.as_ref().map(|v| v.label.as_str()).filter(|l| !l.is_empty()).unwrap_or("rexc");
     let tab = st.active_window().map(|w| tabs.title_of(w)).unwrap_or_default();
-    menu.set_title(session, &tab);
+    menu.set_title(session);
     window.set_title(Some(&if tab.is_empty() { session.to_owned() } else { format!("{tab} — {session}") }));
 }
 
